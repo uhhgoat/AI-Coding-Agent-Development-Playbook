@@ -1,7 +1,6 @@
 # Robotics Skills
 
-Reserved for generalized robotics, ROS, SLAM, perception, and hardware-safety
-skill examples.
+[Route a simulated request](simulation-request-routing/SKILL.md) demonstrates how a project skill selects specialists and preserves authority boundaries.
 
 Robotics skills often include high-risk physical-system guidance. Keep examples
 generic, conservative, and explicit about simulation, dry-run, operator
