@@ -23,3 +23,5 @@ Current samples:
 - `unity-scene-editing/`
 - `unity-input-system-settings/`
 - `unity-ml-agents-training-operations/`
+- [Operate a shared Editor through a CLI](unity-cli-editor/SKILL.md)
+- [Verify an Editor fixture and Play mode behavior](unity-cli-validation/SKILL.md)
