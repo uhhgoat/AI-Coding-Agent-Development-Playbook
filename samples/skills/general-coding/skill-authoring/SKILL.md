@@ -52,6 +52,14 @@ large policy dumps.
    - Run markdown or schema checks when the repository provides them.
    - Inspect `git diff --check` and confirm only intended files changed.
 
+## Public sample review
+
+1. Inventory everything that will ship, including nested archives, generated previews and native project files. Confirm ownership or redistribution terms for bundled dependencies, assets and examples.
+2. Write fresh examples with invented identifiers, dates, measurements and locations. Replace links to private material with portable instructions or an included synthetic fixture. Check generated commands and manifests for workstation paths.
+3. Inspect the actual candidate bytes. Read image metadata and visually inspect screenshots for identifying text. Unpack archives and inspect members. For a compressed native file, use a format-aware reader or inspect its decompressed contents, including saved editor state, output directories and external references. A source-text scan alone cannot cover those fields.
+4. Remove private metadata or regenerate the artifact. Inspect the resulting bytes again, reopen the file with the target tool and run its functional validator. Check that replaying the generator preserves the intended portable references. Record the candidate digest and checks in the review.
+5. Review the exact staged paths and diff. If sensitive content was previously published, identify the affected revision privately and refer any history or distribution remediation to the repository owner. A clean successor still leaves earlier published revisions addressable.
+
 ## Reporting
 
 State the skill name, canonical path, wrappers added, source material used, what
