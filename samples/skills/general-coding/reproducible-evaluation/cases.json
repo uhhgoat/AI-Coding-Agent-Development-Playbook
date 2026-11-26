@@ -1,0 +1,5 @@
+[
+  {"id": "red", "category": "recognized", "input": "RED", "expected": "red"},
+  {"id": "blue", "category": "recognized", "input": "Blue", "expected": "blue"},
+  {"id": "unknown", "category": "negative-control", "input": "?", "expected": null}
+]

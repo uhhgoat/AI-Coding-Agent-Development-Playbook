@@ -35,3 +35,4 @@ Current samples:
 - `upstream-contribution-workflow/`
 - `windows-workspace-permission-guard/`
 - [Branch and release handoff](branch-release-handoff/SKILL.md)
+- [Reproducible evaluations](reproducible-evaluation/SKILL.md)
