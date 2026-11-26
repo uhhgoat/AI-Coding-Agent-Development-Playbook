@@ -1,0 +1,38 @@
+{
+  "target_state": "as-built",
+  "units": "m",
+  "datum": "zone A finished floor",
+  "constraints": [
+    {
+      "id": "width-A",
+      "endpoints": "inside finished faces of opposing walls in zone A",
+      "observations": [
+        {
+          "source": "synthetic drawing",
+          "value": 3.0
+        },
+        {
+          "source": "synthetic field measurement",
+          "value": 3.2
+        }
+      ],
+      "selected_source": "synthetic field measurement",
+      "reason": "direct measurement of the requested as-built condition"
+    },
+    {
+      "id": "floor-A",
+      "finished_floor_z": 0.0,
+      "source": "declared datum"
+    },
+    {
+      "id": "floor-B",
+      "finished_floor_z": 0.3,
+      "source": "synthetic level measurement relative to zone A"
+    },
+    {
+      "id": "ceiling-B",
+      "underside_z": null,
+      "source": null
+    }
+  ]
+}
