@@ -3,6 +3,10 @@
 Use this guide when you want an AI coding agent to adapt the workflow playbook
 to an existing repository.
 
+## Choose a project profile
+
+Fill in the [adoption profile](adoption-profile.md) with the maintainer before generating standing instructions. Use the observed workflow until the owner accepts a change. Link the accepted choices from the root instructions and reuse existing commands and document locations.
+
 ## Recommended Process
 
 1. Give the agent the main playbook file or the whole repository.
