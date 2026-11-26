@@ -34,3 +34,4 @@ Current samples:
 - `static-site-launch-safety/`
 - `upstream-contribution-workflow/`
 - `windows-workspace-permission-guard/`
+- [Branch and release handoff](branch-release-handoff/SKILL.md)
