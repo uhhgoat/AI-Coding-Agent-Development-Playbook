@@ -88,3 +88,7 @@ For a Unity project, the agent might create:
 
 Do not copy Unity sample skills verbatim unless the target project actually
 uses the same pattern. Treat them as examples of how to write a skill.
+
+## Maintain the adoption
+
+Keep an [adoption record](adoption-record.md) alongside the project instructions. Update it when adopting another upstream revision or deliberately diverging from a sample.
