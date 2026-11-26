@@ -62,3 +62,11 @@ work. Keep documentation aligned with that authority:
 - Verification:
 - Next intended move: <authorized plan item, or `No active next move — await direction.`>
 ```
+
+## Review the shipped instructions
+
+Identify who needs to act after the change. End users need visible steps and expected results. Developers need current interfaces and compatibility details. Operators need internal commands, recovery steps and access requirements. Keep internal material outside customer exports.
+
+For a renamed control, update the affected task instructions and check whether a screenshot shows the old label. Build the guide from the reviewed source and images. In the distributed reader, navigate from the guide index to the task, follow its links, inspect illustrations at a supported narrow width and exercise the documented action. Record the product candidate and guide revision or bundle digest with the observation. Flag missing guide coverage explicitly.
+
+For an internal refactor that preserves visible behavior, supported interfaces and commands, record that reasoning in the review. No user-guide edit is needed in that example.
