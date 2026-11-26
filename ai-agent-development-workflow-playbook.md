@@ -1095,6 +1095,19 @@ For every validation run that matters, record:
 If tests cannot be run, state why in the final handoff and, if important, in
 the relevant status or plan document.
 
+### Reusing verification evidence
+
+For each claim, link the prior observation and its input, revision, configuration and environment. Inspect the diff for a changed dependency that could affect that claim. Record which observation remains applicable, what requires a fresh check, and what remains unknown.
+
+| Change | Evidence that may carry forward | Smallest relevant new observation |
+| --- | --- | --- |
+| Rename a UI control | Unchanged computation on fixed inputs | Exercise the renamed control through the normal user path |
+| Repackage a tested component | Behavior checks for identical component bytes and dependencies | Verify package contents, installation and startup in the target profile |
+| Change an execution adapter | Unchanged unrelated interface checks | Replay a fixed input through the changed adapter and inspect the result |
+| Move from simulation to physical hardware | Replay and simulation results within their original scope | Identify the hardware claim and operator-approved observation needed to establish it |
+
+In the handoff distinguish checks run now, prior evidence reused with its basis, and observations still due. A passing command, passing assertion, observed runtime behavior, and owner acceptance support different claims. A missing result does not authorize an expensive run. Use the project's validation budget and record uncertainty when the required observation is unavailable.
+
 ## Documentation Update Matrix
 
 Use this matrix to decide what to update:
